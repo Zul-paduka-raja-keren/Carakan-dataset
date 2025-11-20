@@ -11,7 +11,7 @@
 3. Write naturally (don't force it to be too neat)
 4. Scan / capture with good lighting
 5. Save as JPG / PNG
-6. Upload to 'contributor_XXX/' folder (make sure to use format 'contributor_name_number of dataset')
+6. Upload to `contributor_XXX/` folder (make sure to use format `contributor_name_number of dataset`)
 
 ## Tips
 - Write with variation (thick-thin, italic, etc)
